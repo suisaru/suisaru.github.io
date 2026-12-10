@@ -14,16 +14,26 @@
 <meta property="og:image" content="https://suisaru.github.io/cover.webp">
 <link rel="icon" href="logo.webp">
 <link rel="stylesheet" href="style.css">
+<style>
+  .masthead, .hero h1 {
+    font-family: "Hiragino Maru Gothic ProN", "Yu Gothic", "Meiryo", system-ui, sans-serif;
+    text-align: center;
+  }
+  .masthead { padding: clamp(16px, 3vw, 32px) 12px; }
+  .masthead a { color: var(--ink); text-decoration: none; font-size: clamp(23px, 5.8vw, 42px); font-weight: 700; letter-spacing: .025em; }
+  .hero { text-align: center; }
+  .hero h1 { font-size: clamp(22px, 3.4vw, 40px); line-height: 1.48; letter-spacing: .01em; margin: 0 0 18px; }
+  .hero > img { width: 100%; height: auto; border-radius: 0; object-fit: contain; }
+  @media (max-width: 680px) {
+    .hero h1 { font-size: clamp(24px, 7.1vw, 36px); margin-bottom: 12px; }
+  }
+</style>
 </head>
 <body><a class="skip" href="#main">本文へ</a>
-<header><div><a class="brand" href="index.html"><img src="logo.webp" alt="" width="112" height="112" loading="lazy">水曜フットサルサークル</a>
-<nav aria-label="ページ"><a href="index.html" aria-current="page">ホーム</a><a href="guide.html">参加案内</a><a href="rules.html">ルール</a>
-</nav></div>
-</header>
+<header class="masthead"><a href="index.html">水曜フットサルサークル</a></header>
 <main id="main" class="home"><div class="hero"><div>
 <h1><span>1人でも気軽に。</span><br><span>ゆる〜く、楽しく、</span><br><em><span>みんなでフットサル。</span></em></h1>
-<p>はじめてボールを蹴る人も、経験のある人も。水曜の夜、一緒にパスをつなぎませんか。
-</p><a class="btn " href="guide.html">初参加の案内を見る<span aria-hidden="true"> →</span></a> <a class="quick" href="https://line.me/R/ti/p/%40wrv4825v">公式LINEで申し込む ↗</a></div><img src="cover.webp" alt="水彩で描いた、パスをつなぐ水サルの仲間たち" width="980" height="722" fetchpriority="high"></div>
+<a class="btn " href="guide.html">初参加の案内を見る<span aria-hidden="true"> →</span></a> <a class="quick" href="https://line.me/R/ti/p/%40wrv4825v">公式LINEで申し込む ↗</a></div><img src="cover.webp" alt="水彩で描いた、パスをつなぐ水サルの仲間たち" width="980" height="722" fetchpriority="high"></div>
 <dl class="facts"><div>
 <dt>開催日時
 </dt>
