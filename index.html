@@ -52,13 +52,23 @@
   .features {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
   .features li {display:grid;justify-items:center;align-content:center;gap:10px;background:#ebf1e6;padding:18px 10px;border-radius:12px;text-align:center;line-height:1.55;font-weight:700}
   .features svg {width:30px;height:30px;color:#367052}
-  .social,footer nav {display:flex;flex-wrap:wrap;gap:12px 24px}
+  .social {display:flex;flex-wrap:wrap;gap:12px 24px}
   .wash,.closing {background:#eaf0e2;border-radius:16px;padding:clamp(20px,4vw,44px);border:0}
   .lead {font-weight:750;font-size:1.35rem}
   .journey {counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
   .journey li {counter-increment:step;padding:12px 14px;border-left:3px solid #81a486;font-weight:700}
   .journey li::before {content:"STEP " counter(step);display:block;color:#46634f;font-size:.8rem;letter-spacing:.06em}
-  footer nav {justify-content:center;width:auto;margin-top:8px}
+  .page-link {
+    display:flex;align-items:center;justify-content:center;gap:.55em;
+    box-sizing:border-box;width:100%;max-width:28rem;min-height:60px;
+    margin:24px auto 0;padding:15px 10px;border:2px solid #28634a;
+    border-radius:16px;background:white;color:#20583f;text-decoration:none;
+    font-size:clamp(1.0625rem,4.6vw,1.25rem);font-weight:700;line-height:1.55;text-align:center
+  }
+  .page-link:hover,.page-link:focus-visible {background:#e1f1e8}
+  .page-link span:first-child {text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+  .page-link span:last-child {flex:none;font-size:1.25em}
+  main {padding-bottom:40px}
   @media(max-width:680px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}.journey{grid-template-columns:1fr}.facts dd br{display:none}.facts dd br::after{content:" "}.facts dd{word-spacing:.12em}}
   .welcome {max-width:38em;margin:0 auto 24px}
   .welcome strong {font-size:1.12rem;color:#285f47}
@@ -100,7 +110,7 @@
 <div class="gallery"><img src="play.webp" alt="照明のついたコートでゲームを楽しむメンバー" width="944" height="514" loading="lazy"><img src="pass.webp" alt="ボールを追いかける女性メンバー" width="445" height="300" loading="lazy"><img src="team.webp" alt="ゲームの合間にコート脇で過ごすメンバー" width="445" height="300" loading="lazy"></div><p class="social"><a href="https://www.instagram.com/futsal_kumamoto/">Instagramで見る ↗</a><a href="https://youtube.com/%40suiyo-futsal">YouTubeで見る ↗</a></p>
 </section><section class="wash">
 <h2>誰もが楽しめるために</h2>
-<p class="lead">上手さよりも、思いやり。</p><p>水サルには「無敵ルール」があります。相手が足の裏でボールを止めている間は、少し離れて待つのが約束。顔を上げて、次のパスをゆっくり探せます。</p><p>ミスを責めず、プレーの強さは相手に合わせて。初心者も経験者も、一緒にパスをつなぎましょう。</p><a href="rules.html">サークルのルールを読む →</a>
+<p class="lead">上手さよりも、思いやり。</p><p>水サルには「無敵ルール」があります。相手が足の裏でボールを止めている間は、少し離れて待つのが約束。顔を上げて、次のパスをゆっくり探せます。</p><p>ミスを責めず、プレーの強さは相手に合わせて。初心者も経験者も、一緒にパスをつなぎましょう。</p><a class="page-link" href="rules.html"><span>サークルのルールを読む</span><span aria-hidden="true">→</span></a>
 </section><section>
 <h2>初参加までの3ステップ</h2>
 <ol class="journey"><li>公式LINEを友だち追加</li><li>参加したい旨をメッセージ</li><li>案内を確認して当日参加</li></ol><p>参加したい日が決まったら、LINEの案内に沿って希望日と必要事項を送り、運営からの返信をご確認ください。</p><div class="invitation"><a class="line-button" href="https://line.me/R/ti/p/%40wrv4825v">公式LINEを友だち追加</a></div>
@@ -110,7 +120,7 @@
 <details><summary>1人で参加しても大丈夫？</summary><p>1人で参加を始めたメンバーも多くいます。コートに着いたら「今日が初参加です」と近くのメンバーに声をかけてください。</p></details>
 <details><summary>女性でも参加できる？</summary><p>もちろんです。女性メンバーも参加しています。チーム分けでは初心者や女性が一つのチームに偏らないよう配慮しています。</p></details>
 <details><summary>毎週参加しないといけない？</summary><p>都合の合う水曜日だけで大丈夫です。参加したい日は事前にお申し込みください。</p></details>
-<details><summary>何を持っていけばいい？</summary><p>動ける服装、運動靴、飲み物、参加費をお持ちください。ボールとビブスはこちらで用意します。サッカー用スパイクは使用できません。</p></details><p><a href="guide.html">持ち物・会場・当日の流れを見る →</a></p>
+<details><summary>何を持っていけばいい？</summary><p>動ける服装、運動靴、飲み物、参加費をお持ちください。ボールとビブスはこちらで用意します。サッカー用スパイクは使用できません。</p></details><p><a class="page-link" href="guide.html"><span>持ち物・会場・<wbr>当日の流れを見る</span><span aria-hidden="true">→</span></a></p>
 </section><section>
 <h2>代表からのメッセージ</h2>
 <img src="representative.webp" alt="代表の寺崎大介" width="212" height="205" loading="lazy">
@@ -122,5 +132,5 @@
 <h2>水曜日の夜<br>一緒にフットサルしませんか？</h2>
 <p>参加するかどうかは、<br>LINEを追加してから考えても大丈夫。</p><a class="line-button" href="https://line.me/R/ti/p/%40wrv4825v">公式LINEを友だち追加</a><p>ご質問だけでもお気軽にどうぞ。</p>
 </section></main>
-<footer>水曜フットサルサークル<nav aria-label="フッター"><a href="guide.html">参加案内</a><a href="rules.html">ルール</a><a href="https://line.me/R/ti/p/%40wrv4825v">公式LINE</a><a href="https://www.instagram.com/futsal_kumamoto/">Instagram</a><a href="https://youtube.com/%40suiyo-futsal">YouTube</a></nav></footer></body></html>
+</body></html>
 
