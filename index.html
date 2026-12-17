@@ -56,16 +56,15 @@
   .social {display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;font-weight:650}
 
   .lead {font-weight:750}
-  .page-link {
-    display:flex;align-items:center;justify-content:center;gap:.55em;
-    box-sizing:border-box;width:100%;max-width:28rem;min-height:60px;
-    margin:24px auto 0;padding:15px 10px;border:2px solid #28634a;
-    border-radius:16px;background:white;color:#20583f;text-decoration:none;
-    font-size:clamp(1.0625rem,4.6vw,1.25rem);font-weight:700;line-height:1.55;text-align:center
-  }
-  .page-link:hover,.page-link:focus-visible {background:#e1f1e8}
-  .page-link span:first-child {text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
-  .page-link span:last-child {flex:none;font-size:1.25em}
+  .home .closing {margin-bottom:18px}
+  .home .next-pages {display:grid;align-items:stretch;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,3vw,18px);max-width:800px;margin:auto}
+  .next-pages a {display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;text-decoration:none;background:#ecf6ed;border:1px solid #c7dfcf;color:#205842;border-radius:18px;padding:16px 3px;line-height:1.5;font-size:clamp(14px,4.25vw,20px)}
+  .next-pages a+a {background:#fff4e4;border-color:#efdcc0;color:#724623}
+  .next-pages small {font-size:clamp(12px,3.4vw,15px);text-wrap:balance}
+  .next-pages a:is(:hover,:focus-visible) {border-color:currentColor;text-decoration:underline}
+  .next-pages svg {width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+  @media(max-width:350px){.home .next-pages a{font-size:13px}}
+  @media(max-width:300px){.home .next-pages{grid-template-columns:1fr}}
   main {padding-bottom:40px}
   @media(max-width:680px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}.journey{grid-template-columns:1fr}.facts dd br{display:none}.facts dd br::after{content:" "}.facts dd{word-spacing:.12em}}
   .welcome {max-width:38em;margin:0 auto 24px}
@@ -117,7 +116,7 @@
   .journey li:nth-child(2) {background:var(--sky)}
   .journey li:last-child {background:var(--peach)}
   .journey li::before {content:counter(step);text-align:center;align-self:center;color:white;background:#29684f;border-radius:50%;width:28px;line-height:28px;flex:none}
-  .journey+p {max-width:38em;margin:20px auto}
+  .journey+.invitation {margin-top:20px}
   details {padding:0 16px;margin:10px 0;border-radius:14px}
   summary {display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:60px;line-height:1.6}
   summary::-webkit-details-marker {display:none}
@@ -200,7 +199,7 @@
 <li>フットサルをやってみたい</li>
 <li>一緒に運動する仲間が欲しい</li>
 <li>久しぶりにボールを蹴りたい</li>
-<li>勝ち負けより楽しくプレーしたい</li></ul>
+<li>勝ち負けを気にせず楽しみたい</li></ul>
 </section><section>
 <h2>水サルってこんなところ</h2>
 <div class="welcome">
@@ -211,24 +210,24 @@
 <ul class="features"><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg>1人でも大歓迎</li>
 <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8M12 16C5 16 3 12 3 7c6 0 9 2 9 9Zm0-3c0-7 4-10 10-10 0 6-3 10-10 10Z"/></svg>未経験でもOK</li>
 <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6"/><path d="M14 15l6 7m-6-2 6-5"/></svg>女性の参加も大歓迎</li>
-<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18m-13 5 3 2 5-5"/></svg><span>行ける時だけ<wbr>フラッと参加OK</span></li></ul>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18m-13 5 3 2 5-5"/></svg><span>行ける時だけ、<wbr>フラッと参加OK</span></li></ul>
 </section><section>
 <h2>水サルの活動風景</h2>
 <div class="gallery"><img src="play.webp" alt="照明のついたコートでゲームを楽しむメンバー" width="944" height="514" loading="lazy"><img src="pass.webp" alt="ボールを追いかける女性メンバー" width="445" height="300" loading="lazy"><img src="team.webp" alt="ゲームの合間にコート脇で過ごすメンバー" width="445" height="300" loading="lazy"></div><p class="social"><a href="https://www.instagram.com/futsal_kumamoto/">Instagramで見る ↗</a><a href="https://youtube.com/%40suiyo-futsal">YouTubeで見る ↗</a></p>
 </section><section class="wash">
-<h2>誰もが楽しめるために</h2>
+<h2>みんなが楽しめるように</h2>
 <img src="rule.webp" width="780" height="410" alt="足裏でボールを止め、パスを出す仲間を探す様子" loading="lazy">
-<p class="lead">上手さよりも、思いやり。</p><p>水サルには「無敵ルール」があります。相手が足の裏でボールを止めている間は、少し離れて待つのが約束。顔を上げて、次のパスをゆっくり探せます。</p><p>ミスを責めず、プレーの強さは相手に合わせて。初心者も経験者も、一緒にパスをつなぎましょう。</p><a class="page-link" href="rules.html"><span>サークルのルールを読む</span><span aria-hidden="true">→</span></a>
+<p class="lead">上手さよりも、思いやり。</p><p>水サルには「無敵ルール」があります。相手が足の裏でボールを止めている間は、少し離れて待つのが約束。顔を上げて、次のパスをゆっくり探せます。</p><p>ミスを責めず、プレーの強さは相手に合わせて。初心者も経験者も、一緒にパスをつなぎましょう。</p>
 </section><section>
 <h2>初参加までの3ステップ</h2>
-<ol class="journey"><li><svg width="30" height="30" aria-hidden="true" viewBox="0 0 29 29" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9"><path d="M5 5h18a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3h-9l-7 5v-5H5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3ZM14 9v8M10 13h8"/></svg>公式LINEを友だち追加</li><li><svg width="30" height="30" aria-hidden="true" viewBox="0 0 29 29" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9"><path d="M3 12 26 3l-8 23-5-10-10-4Zm10 4L26 3"/></svg>参加したい旨をメッセージ</li><li><svg width="30" height="30" aria-hidden="true" viewBox="0 0 29 29" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9"><path d="M4 6h21v20H4zM4 12h21M9 3v6M20 3v6M10 18l3 3 6-6"/></svg>案内を確認して当日参加</li></ol><p>参加したい日が決まったら、LINEの案内に沿って希望日と必要事項を送り、運営からの返信をご確認ください。</p><div class="invitation"><a class="line-button" href="https://line.me/R/ti/p/%40wrv4825v">公式LINEで初参加を申し込む</a></div>
+<ol class="journey"><li><svg width="30" height="30" aria-hidden="true" viewBox="0 0 29 29" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9"><path d="M5 5h18a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3h-9l-7 5v-5H5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3ZM14 9v8M10 13h8"/></svg>公式LINEを友だち追加</li><li><svg width="30" height="30" aria-hidden="true" viewBox="0 0 29 29" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9"><path d="M3 12 26 3l-8 23-5-10-10-4Zm10 4L26 3"/></svg>LINEで参加希望日を送る</li><li><svg width="30" height="30" aria-hidden="true" viewBox="0 0 29 29" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9"><path d="M4 6h21v20H4zM4 12h21M9 3v6M20 3v6M10 18l3 3 6-6"/></svg>案内を確認して当日コートへ</li></ol><div class="invitation"><a class="line-button" href="https://line.me/R/ti/p/%40wrv4825v">公式LINEで初参加を申し込む</a></div>
 </section><section>
 <h2>よくある質問</h2>
 <details><summary>まったくの初心者でも大丈夫？</summary><p>大丈夫です。水サルは、女性や初心者の方が気軽にフットサルを楽しめるように作ったサークルです。</p><p>経験者のメンバーも、上手にプレーすることより、みんなで楽しむことを大切にしています。初めてボールを蹴る方も大歓迎です。</p></details>
-<details><summary>1人で参加しても大丈夫？</summary><p>もちろんです！最初はちょっと緊張するかもしれませんが、水サルのメンバーのほとんどが、初めは1人で参加しました。</p><p>メンバーの99％が、SNSやネットの募集掲示板を見て参加しています。知り合いがいなくても、気軽に来てくださいね。</p></details>
+<details><summary>1人で参加しても大丈夫？</summary><p>もちろんです！最初はちょっと緊張するかもしれませんが、水サルのメンバーのほとんどが、初めは1人で参加しました。</p><p>知り合いがいなくても、気軽に来てくださいね。</p></details>
 <details><summary>女性でも参加できる？</summary><p>もちろんです。女性メンバーも参加しています。チーム分けでは初心者や女性が一つのチームに偏らないよう配慮しています。</p></details>
 <details><summary>毎週参加しないといけない？</summary><p>毎週参加しなくても大丈夫です。「今日は仕事が早く終わりそうだから、今夜は参加しようかな」と、仕事帰りにフラッと参加するのも大歓迎です！</p><p>空きがあれば、開催直前までお申し込みいただけます。予定が空いた週だけでも、ご自身のペースで気軽にご参加ください。</p></details>
-<details><summary>何を持っていけばいい？</summary><p>動ける服装、運動靴、飲み物、参加費をお持ちください。ボールとビブスはこちらで用意します。サッカー用スパイクは使用できません。</p></details><p><a class="page-link" href="guide.html"><span>持ち物・会場・<wbr>当日の流れを見る</span><span aria-hidden="true">→</span></a></p>
+<details><summary>何を持っていけばいい？</summary><p>動ける服装、運動靴、飲み物、参加費をお持ちください。ボールとビブスはこちらで用意します。サッカー用スパイクは使用できません。</p></details>
 </section><section class="letter">
 <h2>代表からのメッセージ</h2>
 <img src="representative.webp" alt="代表の寺崎大介" width="212" height="205" loading="lazy">
@@ -239,6 +238,10 @@
 </section><section class="closing">
 <h2>水曜日の夜<br>一緒にフットサルしませんか？</h2>
 <p>参加するかどうかは、<br>LINEを追加してから考えても大丈夫。</p><a class="line-button" href="https://line.me/R/ti/p/%40wrv4825v">公式LINEで初参加を申し込む</a><p>ご質問だけでもお気軽にどうぞ。</p>
-</section></main>
+</section>
+<nav class="next-pages" aria-label="参加前に確認する">
+<a href="guide.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><strong>参加案内</strong><small>会場・持ち物・<wbr>当日の流れ</small></a>
+<a href="rules.html"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m12 7 5 4-2 5H9l-2-5zM12 7V2M7 11 2.5 9M17 11l4.5-2M9 16l-3 4M15 16l3 4"/></svg><strong>サークルのルール</strong><small>みんなで楽しむ<wbr>ためのルール</small></a>
+</nav></main>
 </body></html>
 
